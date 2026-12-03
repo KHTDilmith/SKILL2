@@ -1,0 +1,73 @@
+{
+  "video": "C:\\Users\\KHThi\\Videos\\video\\animated-videos\\out\\How People Woke Up Before Alarm Clocks (1850)\\How People Woke Up Before Alarm Clocks (1850).mp4",
+  "score": 100,
+  "max_score": 100,
+  "min_score": 80,
+  "passed": true,
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "duration_s": 21.5,
+    "nb_frames": 642,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_rate": 48000
+  },
+  "checks": {
+    "check_1_format_and_length": {
+      "score": 20,
+      "max_score": 20,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "duration_s": 21.5,
+      "passed": true
+    },
+    "check_2_first_500ms_motion": {
+      "score": 15,
+      "max_score": 15,
+      "mad_0_to_250ms": 0.14821,
+      "mad_0_to_500ms": 0.10966,
+      "changed_pixels_pct": 92.32,
+      "passed": true
+    },
+    "check_3_visual_density_and_gaps": {
+      "score": 30,
+      "max_score": 30,
+      "composition_change_count": 9,
+      "composition_changes_s": [
+        0.0,
+        2.5,
+        6.0,
+        9.0,
+        12.0,
+        16.0,
+        17.5,
+        19.5,
+        21.0
+      ],
+      "static_holds_over_2_5s": [],
+      "event_gaps_over_4s": [],
+      "passed": true
+    },
+    "check_4_loop_seam": {
+      "score": 20,
+      "max_score": 20,
+      "frame_0_vs_last_l1_similarity": 0.9984,
+      "frame_0_vs_last_similarity": 0.9984,
+      "end_0_5s_rms_db": -19.16,
+      "prev_1_5s_rms_db": -14.75,
+      "end_drop_db": 4.41,
+      "passed": true
+    },
+    "check_5_audio_valleys": {
+      "score": 15,
+      "max_score": 15,
+      "overall_rms_db": -17.01,
+      "audio_valleys_over_3s": [],
+      "passed": true
+    }
+  },
+  "issues": []
+}
